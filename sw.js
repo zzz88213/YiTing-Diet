@@ -1,4 +1,4 @@
-const CACHE_NAME = 'diet-tracker-v4.0';
+const CACHE_NAME = 'diet-tracker-v4.1';
 const urlsToCache = [
   './index.html',
   './manifest.json',
